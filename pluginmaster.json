@@ -29,14 +29,14 @@
       "MerchantTrump"
     ],
     "InternalName": "MerchantAssist",
-    "Changelog": "增加了本地对所有机制的处理，不再依赖BossModReborn",
-    "AssemblyVersion": "1.1.0.1",
+    "Changelog": "优化了流程可能卡死的问题；重构UI。",
+    "AssemblyVersion": "1.1.0.2",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Angelways/DalamudPlugins/main/plugins/MerchantAssist/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Angelways/DalamudPlugins/main/plugins/MerchantAssist/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1795856272"
+    "LastUpdate": "1795937993"
   },
   {
     "Author": "Angelways",
