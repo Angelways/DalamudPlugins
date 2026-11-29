@@ -46,9 +46,9 @@ MerchantAssist 用于双人游玩「深读商客奇谭」。队长和队员都�
 
 ## 自动精制和自动修理
 
-有需要时，可以使用 Daily Routines（DR）的自动修理和自动精制。MerchantAssist 已对该插件的修理和精制流程做了适配。
+MerchantAssist 流程运行期间会阻止副本内的所有修理与魔晶石精制。完成副本并退出后，插件会在下一次申请参加副本前预留 **15 秒**。请在这段窗口期内完成修理和精制。
 
-如果想减少流程中断，可以关闭自动精制，在 DR 自动修理中开启「允许委托非玩家角色修理」和「优先委托非玩家角色修理」，然后在维修 NPC 附近启动 MerchantAssist。
+如需自动修理，可在自动修理功能中选择 NPC 维修。例如，在 Daily Routines（DR）的自动修理中开启「允许委托非玩家角色修理」和「优先委托非玩家角色修理」，然后在修理工 NPC 附近启动 MerchantAssist。
 
 ![DR 自动修理的两项维修 NPC 设置](assets/merchantassist-tutorial/dr-npc-repair.png)
 
